@@ -30,7 +30,6 @@ Add security checks to every stage, so that unsafe changes are stopped before de
 | Secret scanning | Gitleaks |
 | Infrastructure scanning | Checkov |
 | Containerization | Docker |
-| Image scanning | Trivy |
 | Infrastructure as code | Terraform |
 | Cloud | AWS |
 
